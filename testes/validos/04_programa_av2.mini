@@ -1,0 +1,11 @@
+// Programa que era do conjunto de testes da AV2
+// Na AV2 era aceito apenas pelo balanceamento dos delimitadores () e {}
+// Na AV3 é analisado léxica, sintática e semânticamente com geração da AST e Tabela de Símbolos
+int main() {
+    int x = 10;
+    if (x > 0) {
+        int y = x * (2 + 3);
+        print(y);
+    }
+    return 0;
+}

@@ -1,0 +1,27 @@
+// Teste de Erros Semânticos
+// 1. Variável não declarada
+x = 10;
+
+// 2. Redeclaração no mesmo escopo
+int duplicado = 1;
+int duplicado = 2;
+
+// 3. Incompatibilidade de tipos na inicialização e atribuição
+int num = "texto";
+bool flag = 123;
+
+// 4. Condição não booleana
+if (10 + 20) {
+    print(1);
+}
+
+// 5. Escopo: variável declarada em bloco interno usada fora
+if (true) {
+    int escopo_local = 99;
+}
+print(escopo_local);
+
+// 6. Chamada de função inexistente ou com argumentos incorretos
+funcaoInexistente(1, 2);
+soma(1);
+soma(1, "errado");

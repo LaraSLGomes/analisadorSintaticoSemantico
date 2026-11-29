@@ -1,0 +1,19 @@
+// Programa 02 - Escopos aninhados, funções customizadas e chamadas pré-definidas
+int global_val = 100;
+
+int calcular(int a, int b) {
+    int parcial = soma(a, b);
+    return mult(parcial, 2);
+}
+
+void processar() {
+    int local_val = 5;
+    if (par(local_val) == false) {
+        int ajustado = local_val + 1;
+        print(ajustado);
+    }
+}
+
+int res = calcular(10, 20);
+print(res);
+processar();

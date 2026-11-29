@@ -1,0 +1,7 @@
+// Teste de Erros Sintáticos
+int x = 10    // Falta ponto e vírgula
+if (x > 5 {   // Falta fechar parêntese na condição
+    print(x);
+}
+
+int y = (a + ; // Expressão sintaticamente malformada

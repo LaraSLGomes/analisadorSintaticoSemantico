@@ -1,0 +1,11 @@
+// Programa 03 - Laço for, operadores aritméticos/lógicos e promoções de tipos
+float acumulador = 0.0;
+
+for (int i = 0; i < 5; i = i + 1) {
+    acumulador = acumulador + i;
+}
+
+bool status = (acumulador >= 10.0) && true;
+if (status) {
+    print("Sucesso no calculo!");
+}

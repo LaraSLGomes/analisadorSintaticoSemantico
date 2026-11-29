@@ -1,0 +1,6 @@
+// Teste de Erros Léxicos
+int a = 10;
+int b = 20 @ 5;       // '@' caractere ilegal
+float valor = 12 # 4;  // '#' caractere ilegal
+string chave = ~"segredo"; // '~' caractere ilegal
+int x = a $ b;        // '$' caractere ilegal
